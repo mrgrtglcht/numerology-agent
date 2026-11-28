@@ -162,7 +162,7 @@
       }
     },
     "quantafate-pin-406f987623b1bc55d1746f64": {
-      "stage": "prepared",
+      "stage": "sending",
       "design_version": 4,
       "owner": "quantafate-unique-posts/part-01",
       "title": "твоя профессия по матрице судьбы",
@@ -189,6 +189,7 @@
     "2026-10-27": "quantafate-pin-3730cc4cb2f528147d0945a1",
     "2026-10-31": "quantafate-pin-781275a494d36a63af5b760b",
     "2026-11-03": "quantafate-pin-3b7da3fc5297c386036782ce",
-    "2026-11-10": "quantafate-pin-564cda36239ab37223801c5e"
+    "2026-11-10": "quantafate-pin-564cda36239ab37223801c5e",
+    "2026-11-28": "quantafate-pin-406f987623b1bc55d1746f64"
   }
 }
