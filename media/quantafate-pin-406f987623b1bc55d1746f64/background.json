@@ -1,0 +1,43 @@
+{
+  "id": "b1",
+  "title": "File:Ernst Ferdinand Oehme - Das Wetterhorn (1829).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_%281829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_%281829%29.jpg/500px-Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_%281829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_(1829).jpg",
+  "original_sha1": "040f14a5cd3ebcb7a9f9afa0a654be093a93e9f1",
+  "width": 3203,
+  "height": 2431,
+  "creator": "Ernst Ferdinand Oehme",
+  "credit": "Gallerix.ru",
+  "license": "Public domain",
+  "license_url": "",
+  "query": "Ernst Ferdinand Oehme painting",
+  "visual_hash": "389c84828086f3d2",
+  "visual_hashes": [
+    "389c84828086f3d2",
+    "b8c484828086f3f2",
+    "98e484828086f7f2",
+    "9ce484c28180e7f3",
+    "38b4a4120087f392",
+    "3884a4520087f3b2",
+    "b8e484520087b3f3",
+    "94e486520081a3f3",
+    "39b4a6520087f393",
+    "39a426530087b3f3",
+    "3ce422530087b3f3",
+    "b4e422530080a3f3",
+    "3c34265100a3f353",
+    "3ca4225100a7b353",
+    "3ca422510887a373",
+    "34a422510880a3f3"
+  ],
+  "file": "b1.jpg",
+  "focus": [
+    0.5,
+    0.5
+  ],
+  "selection_reason": "fresh public-domain carousel background",
+  "sha256": "b25311d7c69458c5e159979adaef725e8de95b4bb0c7c180ed05e16cbc1905a1",
+  "modifications": "cropped to 9:16, darkened, overlaid with text",
+  "download_url": "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/3bb14bd18b21093fc3a9c34b5da6a6a483d632eb/media/quantafate-pin-406f987623b1bc55d1746f64/background.jpg"
+}
