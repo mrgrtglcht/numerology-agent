@@ -941,6 +941,37 @@
         "88984c4d14000001",
         "9c9a4c4d14000001"
       ]
+    },
+    "quantafate-pin-406f987623b1bc55d1746f64/part-01": {
+      "batch": "quantafate-pin-406f987623b1bc55d1746f64",
+      "part": 1,
+      "identities": [
+        "original_sha1:040f14a5cd3ebcb7a9f9afa0a654be093a93e9f1",
+        "page:https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_(1829).jpg",
+        "sha256:b25311d7c69458c5e159979adaef725e8de95b4bb0c7c180ed05e16cbc1905a1",
+        "url:https://upload.wikimedia.org/wikipedia/commons/9/9c/Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_%281829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_(1829).jpg",
+      "title": "File:Ernst Ferdinand Oehme - Das Wetterhorn (1829).jpg",
+      "visual_hash": "389c84828086f3d2",
+      "visual_hashes": [
+        "389c84828086f3d2",
+        "b8c484828086f3f2",
+        "98e484828086f7f2",
+        "9ce484c28180e7f3",
+        "38b4a4120087f392",
+        "3884a4520087f3b2",
+        "b8e484520087b3f3",
+        "94e486520081a3f3",
+        "39b4a6520087f393",
+        "39a426530087b3f3",
+        "3ce422530087b3f3",
+        "b4e422530080a3f3",
+        "3c34265100a3f353",
+        "3ca4225100a7b353",
+        "3ca422510887a373",
+        "34a422510880a3f3"
+      ]
     }
   }
 }
