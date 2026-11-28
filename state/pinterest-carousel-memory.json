@@ -162,7 +162,7 @@
       }
     },
     "quantafate-pin-406f987623b1bc55d1746f64": {
-      "stage": "sending",
+      "stage": "accepted",
       "design_version": 4,
       "owner": "quantafate-unique-posts/part-01",
       "title": "твоя профессия по матрице судьбы",
@@ -181,7 +181,8 @@
         "arcana:profession:FR:5",
         "arcana:profession:FR:6"
       ],
-      "prepared_at": "2026-11-28T22:33:42.067240+00:00"
+      "prepared_at": "2026-11-28T22:33:42.067240+00:00",
+      "receipt": {}
     }
   },
   "days": {
