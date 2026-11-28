@@ -160,6 +160,28 @@
         "url": "https://www.pinterest.com/pin/1141592205584728917/",
         "post_id": "1141592205584728917"
       }
+    },
+    "quantafate-pin-406f987623b1bc55d1746f64": {
+      "stage": "prepared",
+      "design_version": 4,
+      "owner": "quantafate-unique-posts/part-01",
+      "title": "твоя профессия по матрице судьбы",
+      "caption": "",
+      "image_urls": [
+        "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/7c249ba437050314b98f8477b25b368951d89adf/media/quantafate-pin-406f987623b1bc55d1746f64/01.png",
+        "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/13beb7137c3cf4117581c8e3b87a566a4e681b60/media/quantafate-pin-406f987623b1bc55d1746f64/02.png",
+        "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/02f513e96485663b53a8ed55962f2b7475fbfc09/media/quantafate-pin-406f987623b1bc55d1746f64/03.png",
+        "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/3fc56ae12cf78588b865ec332eda4985467d6b4a/media/quantafate-pin-406f987623b1bc55d1746f64/04.png",
+        "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/c0e07091c286200505f85411941b9146b4d7014d/media/quantafate-pin-406f987623b1bc55d1746f64/05.png"
+      ],
+      "preview_url": "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/f036f562caddba909647e89fac7db425643b7afc/media/quantafate-pin-406f987623b1bc55d1746f64/preview.jpg",
+      "units": [
+        "arcana:profession:FR:3",
+        "arcana:profession:FR:4",
+        "arcana:profession:FR:5",
+        "arcana:profession:FR:6"
+      ],
+      "prepared_at": "2026-11-28T22:33:42.067240+00:00"
     }
   },
   "days": {
