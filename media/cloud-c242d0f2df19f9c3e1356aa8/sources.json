@@ -1,0 +1,48 @@
+{
+  "backgrounds": [
+    {
+      "id": "b2",
+      "title": "File:Carl Johan Fahlcrantz - Romantiskt insjölandskap med ruin.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Carl_Johan_Fahlcrantz_-_Romantiskt_insj%C3%B6landskap_med_ruin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Carl_Johan_Fahlcrantz_-_Romantiskt_insj%C3%B6landskap_med_ruin.jpg/500px-Carl_Johan_Fahlcrantz_-_Romantiskt_insj%C3%B6landskap_med_ruin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Carl_Johan_Fahlcrantz_-_Romantiskt_insj%C3%B6landskap_med_ruin.jpg",
+      "original_sha1": "aa3dd76703490c14de19c159381ac0f7f0117bc3",
+      "width": 2283,
+      "height": 1715,
+      "creator": "Attributed to   Carl Johan Fahlcrantz",
+      "credit": "Bukowskis, Stockholm 25 November 2009, Sale 554, lot 263A",
+      "license": "Public domain",
+      "license_url": "",
+      "query": "romantic ruins painting",
+      "visual_hash": "c302536321e3e1f1",
+      "visual_hashes": [
+        "c302536321e3e1f1",
+        "c202536321e3e1e1",
+        "8202436321e1e1e1",
+        "0203436321a1e3e1",
+        "c302936361e1e1e1",
+        "c302d36361e1e1e1",
+        "8202d36361e1e1e1",
+        "0283d3636121c1e1",
+        "c383916360c1e1e1",
+        "c303916360e1e1e1",
+        "8303d16360e1e1e1",
+        "0383d1636061c1a1",
+        "c303914160c0e1e1",
+        "c32b914160c0e1e1",
+        "032991416060e0e1",
+        "0381d1416061c0e1"
+      ],
+      "file": "b2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "selection_reason": "fresh atmospheric background for relationship oracle",
+      "sha256": "7d9f6f8a1f2654c0c3f54eb9ae5ece9918cf27616bac822020c91e3e870e6e83",
+      "modifications": "cropped to 9:16, darkened, overlaid with text",
+      "public_url": "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/168bf10964a1207c763a7f981ee1b8e8e1a85ebb/media/oracle-c242d0f2df19f9c3e1356aa8/background.jpg"
+    }
+  ],
+  "tarot_manifest": null
+}
