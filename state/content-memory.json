@@ -5013,7 +5013,7 @@
       "created_at": "2026-11-29T09:02:30.615218+00:00",
       "deliveries": {
         "tiktok": {
-          "status": "sending",
+          "status": "accepted",
           "receipt": {
             "provider": "postwire",
             "id": "7beab595-1734-4ecf-8a2d-ecc1709abfa6",
@@ -5023,7 +5023,7 @@
             "auto_add_music": true,
             "privacy_level": "PUBLIC_TO_EVERYONE"
           },
-          "updated_at": "2026-11-29T09:02:57.411673+00:00"
+          "updated_at": "2026-11-29T09:03:00.570963+00:00"
         }
       },
       "formats": [
