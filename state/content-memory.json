@@ -5016,11 +5016,14 @@
           "status": "sending",
           "receipt": {
             "provider": "postwire",
-            "expected_text_hash": "0d266f37504868f16c13f977b500b03c95098fdac9a68686be1a529b54c3a3a4",
-            "expected_asset_count": 5,
-            "run_at": "2026-12-11T21:27:00+00:00"
+            "id": "7beab595-1734-4ecf-8a2d-ecc1709abfa6",
+            "status": "queued",
+            "run_at": "2026-12-11T21:27:00+00:00",
+            "asset_count": 5,
+            "auto_add_music": true,
+            "privacy_level": "PUBLIC_TO_EVERYONE"
           },
-          "updated_at": "2026-11-29T09:02:50.419901+00:00"
+          "updated_at": "2026-11-29T09:02:57.411673+00:00"
         }
       },
       "formats": [
