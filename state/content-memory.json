@@ -4881,21 +4881,36 @@
       "tail": null,
       "part": null,
       "sources": [],
-      "status": "prepared",
+      "status": "published",
       "created_at": "2026-11-25T00:47:02.124365+00:00",
       "deliveries": {
         "tiktok": {
-          "status": "accepted",
+          "status": "published",
           "receipt": {
             "provider": "postwire",
             "id": "c165a1d2-ef50-4077-856b-78bc094cea52",
-            "status": "queued",
+            "status": "published",
             "run_at": "2026-12-04T21:27:00+00:00",
             "asset_count": 5,
             "auto_add_music": true,
-            "privacy_level": "PUBLIC_TO_EVERYONE"
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "result": {
+              "id": "p_pub_url~v2.7715564353969342494",
+              "ok": true,
+              "items": 5,
+              "status": "processing",
+              "platform": "tiktok",
+              "post_type": "photo",
+              "privacy_level": "PUBLIC_TO_EVERYONE"
+            },
+            "status_check": {
+              "platform": "tiktok",
+              "id": "p_pub_url~v2.7715564353969342494",
+              "status": "publish_complete",
+              "url": "https://www.tiktok.com/@quanta.aura/video/7715564401708862751"
+            }
           },
-          "updated_at": "2026-11-25T00:47:31.500561+00:00"
+          "updated_at": "2026-12-04T21:31:26.611066+00:00"
         }
       },
       "formats": [
