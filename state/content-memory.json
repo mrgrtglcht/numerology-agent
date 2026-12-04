@@ -860,7 +860,7 @@
       "created_at": "2026-10-20T15:25:41.915365+00:00",
       "deliveries": {
         "tiktok": {
-          "status": "sending",
+          "status": "accepted",
           "receipt": {
             "provider": "postwire",
             "id": "d7861619-fe7e-4c09-ad34-12397c05e53f",
@@ -870,7 +870,7 @@
             "auto_add_music": true,
             "privacy_level": "PUBLIC_TO_EVERYONE"
           },
-          "updated_at": "2026-12-04T21:32:28.695320+00:00"
+          "updated_at": "2026-12-04T21:32:31.866865+00:00"
         }
       },
       "formats": [
