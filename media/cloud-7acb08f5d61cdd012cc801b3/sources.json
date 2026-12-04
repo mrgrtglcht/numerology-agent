@@ -1,0 +1,47 @@
+{
+  "backgrounds": [
+    {
+      "id": "b3",
+      "title": "File:Particolare della \"Abbazia nel querceto\" di Friedrich.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Particolare_della_%22Abbazia_nel_querceto%22_di_Friedrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Particolare_della_%22Abbazia_nel_querceto%22_di_Friedrich.png/500px-Particolare_della_%22Abbazia_nel_querceto%22_di_Friedrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Particolare_della_%22Abbazia_nel_querceto%22_di_Friedrich.png",
+      "original_sha1": "b690d1903272012c5032170695c94ba54eca2936",
+      "width": 881,
+      "height": 1265,
+      "creator": "Caspar David Friedrich",
+      "credit": "Unknown source Unknown source",
+      "license": "Public domain",
+      "license_url": "",
+      "query": "Caspar David Friedrich abbey painting",
+      "visual_hash": "c666060763e16040",
+      "visual_hashes": [
+        "c666060763e16040",
+        "4622070773e1e060",
+        "0620070f73e1e060",
+        "6224070f7361e060",
+        "4262074771e06040",
+        "4222074771c0e040",
+        "0624174771e1e060",
+        "6225174771e1e060",
+        "83a2575761e060c0",
+        "c362575771e060c0",
+        "8264574771e160e0",
+        "6305574771e1c0e0",
+        "8be35555a5c0e0c0",
+        "83615555a5c060c0",
+        "83455555a5e140e0",
+        "a3455555a5e1c0e0"
+      ],
+      "file": "b3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "selection_reason": "public-domain background for saved unpublished part",
+      "sha256": "2fc7177e43432796f9a90ae27db0dc51c3edb760e78258ad486f13f9ab9817de",
+      "modifications": "cropped to 9:16, darkened, overlaid with text"
+    }
+  ],
+  "tarot_manifest": "assets/tarot/public-domain-manifest.json"
+}
