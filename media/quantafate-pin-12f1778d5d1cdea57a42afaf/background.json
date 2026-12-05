@@ -1,0 +1,43 @@
+{
+  "id": "b2",
+  "title": "File:CDFriedrich Abtei im Eichwald.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/CDFriedrich_Abtei_im_Eichwald.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/CDFriedrich_Abtei_im_Eichwald.JPG/500px-CDFriedrich_Abtei_im_Eichwald.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:CDFriedrich_Abtei_im_Eichwald.JPG",
+  "original_sha1": "c2fa24f1c27386bfc19e087c49f5f17411df52ec",
+  "width": 2905,
+  "height": 2000,
+  "creator": "Caspar David Friedrich",
+  "credit": "Berlin, Nationalgalerie",
+  "license": "Public domain",
+  "license_url": "",
+  "query": "Caspar David Friedrich abbey painting",
+  "visual_hash": "c8d8cc4c14a000f0",
+  "visual_hashes": [
+    "c8d8cc4c14a000f0",
+    "d8d8cc4d14a08000",
+    "d8d8cc4d14a08000",
+    "d8c8cc4d14a08000",
+    "c8dacc4c16a000f0",
+    "d8dacc4d16a00000",
+    "d8da4c4d14a00000",
+    "d8c84c4d14a08000",
+    "989acc4c96a000e0",
+    "9cdacc4c96a00000",
+    "98dacc4c96a00000",
+    "98d8cc4c96a00000",
+    "9c98c48e922000e0",
+    "9498c48e92200000",
+    "98d8c48e92200000",
+    "98d8c48e92220000"
+  ],
+  "file": "b2.jpg",
+  "focus": [
+    0.5,
+    0.5
+  ],
+  "selection_reason": "fresh public-domain carousel background",
+  "sha256": "4719d4fa3697e9be876b227fbfc6750f869604deaafd35639b3939854f8c7afa",
+  "modifications": "cropped to 9:16, darkened, overlaid with text",
+  "download_url": "https://raw.githubusercontent.com/mrgrtglcht/numerology-agent/ab534fbaab1c4f17545584c0ad2b4637876aeb6d/media/quantafate-pin-12f1778d5d1cdea57a42afaf/background.jpg"
+}
