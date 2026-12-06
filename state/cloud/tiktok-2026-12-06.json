@@ -1,5 +1,6 @@
 {
-  "stage": "started",
+  "stage": "preparation_failed",
+  "owner": "cloud-tiktok-2026-12-06/oracle",
   "target": "tiktok",
   "day": "2026-12-06"
 }
